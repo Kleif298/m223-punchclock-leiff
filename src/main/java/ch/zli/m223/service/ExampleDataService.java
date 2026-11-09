@@ -64,7 +64,7 @@ public class ExampleDataService {
         createEntry(
             "2023-12-03T12:20:00",
             "2023-12-03T18:00:00",
-            myCategory,
+            homeOffice,
             Set.of(myTag, myTag2));
         createEntry(
             "2024-01-04T12:20:00",
